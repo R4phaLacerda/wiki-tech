@@ -1,0 +1,62 @@
+.card {
+  background: white;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin: 1rem 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.2);
+  transform: translateY(-2px);
+  border-color: var(--primary);
+}
+
+.card.highlight {
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.1) 0%, rgba(5, 150, 105, 0.1) 100%);
+  border: 2px solid var(--primary);
+  border-left: 5px solid var(--primary);
+}
+
+.icon {
+  font-size: 2rem;
+  margin-right: 0.5rem;
+  display: inline-block;
+}
+
+.title {
+  margin: 0.5rem 0 1rem 0;
+  color: var(--primary);
+  font-size: 1.3rem;
+}
+
+.content {
+  color: var(--foreground);
+  line-height: 1.6;
+}
+
+.content p {
+  margin-bottom: 0.8rem;
+}
+
+.content ul,
+.content ol {
+  margin: 1rem 0 1rem 1.5rem;
+}
+
+.content li {
+  margin-bottom: 0.5rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  .card {
+    background: #1a1a1a;
+    border-color: var(--border-color);
+  }
+
+  .card.highlight {
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.2) 0%, rgba(5, 150, 105, 0.2) 100%);
+  }
+}
